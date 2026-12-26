@@ -3,7 +3,11 @@
 </p>
 
 <h1 align="center">KaniShop</h1>
-
+<p align="center">
+  <a href="https://github.com/kanivex/KaniShop/releases/latest/download/KaniShop-v1.0.0.apk">
+    <img src="https://img.shields.io/badge/Download_APK-v1.0.0-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Download APK">
+  </a>
+</p>
 <p align="center">
   Каталог товаров на Flutter с поиском и персональным избранным
 </p>
